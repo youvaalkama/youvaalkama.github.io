@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Youva Alkama freelance</title>
-<meta name="claude:search" content="Site vitrine d'un développeur freelance Full Stack Java / Angular spécialisé dans l'intégration d'intelligence artificielle. Présente les services, compétences, projets réalisés, formation et un contact. Style portfolio professionnel sobre, acier, noir et rouge.">
+<meta name="claude:search" content="Site vitrine d'un développeur freelance Full Stack Java / Angular spécialisé dans l'intégration d'intelligence artificielle, qui propose aussi des back-offices sur mesure pour artisans et petites entreprises (clients, devis, chiffre d'affaires, marges). Présente les services, un exemple de tableau de bord, compétences, projets réalisés, formation et un contact. Style portfolio professionnel sobre, acier, noir et rouge.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -36,7 +36,7 @@ nav .cta{background:var(--red)}
 </style>
 <nav><div class="wrap">
 <b>Youva Alkama<span>.</span></b>
-<div class="links"><a href="#services">Services</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a class="cta" href="#contact">Me contacter</a></div>
+<div class="links"><a href="#services">Services</a><a href="#back-office">Artisans et TPE</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a class="cta" href="#contact">Me contacter</a></div>
 </div></nav>
 
 <style>
@@ -60,7 +60,7 @@ nav .cta{background:var(--red)}
 <div>
 <span class="status"><i></i>Disponible pour de nouvelles missions</span>
 <h1>Développeur Full Stack Java / Angular, spécialisé en intégration d'IA</h1>
-<p class="lead">J'aide les entreprises à concevoir des applications web fiables et à y intégrer des fonctions d'intelligence artificielle utiles : assistant conversationnel, lecture automatique de documents, recommandation.</p>
+<p class="lead">J'aide les entreprises, des artisans et TPE jusqu'aux grands comptes, à concevoir des applications web fiables : back-office pour centraliser clients, devis et chiffres, et intégration de fonctions d'IA utiles.</p>
 <div class="btns"><a class="btn main" href="#contact">Parler de votre projet</a><a class="btn" href="#projets">Voir mes réalisations</a></div>
 <div class="facts">
 <div><strong>~3 ans</strong>d'expérience en conseil</div>
@@ -128,6 +128,85 @@ nav .cta{background:var(--red)}
 </div></section>
 
 <style>
+.bo{background:var(--panel)}
+.bo .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:860px){.bo .grid{grid-template-columns:minmax(0,1fr)}}
+.bo .tag{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:14px;padding:4px 12px;border-radius:99px;margin-bottom:14px}
+.bo .lead{font-size:18px;margin:0 0 22px;max-width:36em}
+.mods{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:0 0 24px;padding:0;list-style:none}
+.mods li{background:var(--bg);border-radius:10px;padding:14px 16px}
+.mods b{display:block;font-family:"Inter Tight",sans-serif;font-size:17px}
+.mods span{color:var(--mute);font-size:15px}
+.dash{background:#0b0c0d;color:#eef1f3;border-radius:14px;padding:18px;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.dash .top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.dash .top b{font-family:"Inter Tight",sans-serif;font-size:17px}
+.dash .top small{color:#a9b3bc;font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.kpis div{background:#1d2226;border-radius:10px;padding:12px}
+.kpis small{display:block;color:#a9b3bc;font-size:13px}
+.kpis strong{font:700 clamp(18px,2.4vw,24px)/1.2 "Inter Tight",sans-serif}
+.kpis em{font-style:normal;color:#4fd17a;font-size:13px}
+.bars{display:grid;gap:8px;margin-bottom:14px}
+.bars div{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:10px;align-items:center;font-size:13px;color:#a9b3bc}
+.bars i{display:block;height:12px;border-radius:6px;background:linear-gradient(90deg,#e8251a,#ff6a5f)}
+.rows{width:100%;border-collapse:collapse;font-size:14px}
+.rows td{padding:8px 4px;border-top:1px solid #2b3137}
+.rows td:last-child{text-align:right}
+.st{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;background:#2b3137}
+.st.ok{background:#174d2b;color:#7ee2a0}.st.wait{background:#4d3a12;color:#ffd27a}
+.dash .note{color:#a9b3bc;font-size:13px;margin:10px 0 0}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:0;margin-top:clamp(28px,4vw,48px);border-top:2px solid var(--ink)}
+.how div{padding:16px 16px 4px 0}
+.how b{display:block;font-family:"Inter Tight",sans-serif;font-size:18px;margin-bottom:4px}
+.how b::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--red);margin-right:8px}
+.how span{color:var(--mute);font-size:15px}
+</style>
+<section class="band bo" id="back-office"><div class="wrap">
+<div class="grid">
+<div>
+<span class="tag">Pour les artisans et TPE</span>
+<h2>Un back-office sur mesure pour piloter votre entreprise</h2>
+<p class="lead">Vous êtes artisan ou dirigeant d'une petite entreprise de 1 à 10 personnes ? Vos clients, devis et chiffres sont éparpillés entre carnets, fichiers Excel et e-mails ? Je crée un outil unique, simple et adapté à votre métier, pour tout centraliser au même endroit.</p>
+<ul class="mods">
+<li><b>Clients et contacts</b><span>Fiches clients, coordonnées, historique des échanges.</span></li>
+<li><b>Devis et factures</b><span>Création rapide, suivi des devis envoyés, acceptés ou en attente.</span></li>
+<li><b>Suivi des chantiers et prestations</b><span>Ce qui est fait, en cours ou à venir, par client.</span></li>
+<li><b>Chiffre d'affaires et marges</b><span>Vos chiffres clés en temps réel, par mois ou par client.</span></li>
+<li><b>Suivi comptable simplifié</b><span>Recettes, dépenses et exports prêts à transmettre à votre expert-comptable.</span></li>
+<li><b>Accès web ou logiciel</b><span>Sur navigateur (ordinateur, tablette, téléphone) ou en logiciel installé.</span></li>
+</ul>
+<a class="btn main" href="#contact">Demander un échange gratuit</a>
+</div>
+<div class="dash" role="img" aria-label="Exemple d'écran de back-office : chiffre d'affaires, marge, devis en cours et liste des derniers devis">
+<div class="top"><b>Tableau de bord</b><small>Exemple d'écran, chiffres fictifs</small></div>
+<div class="kpis">
+<div><small>CA du mois</small><strong>18 400 €</strong><em>+12 %</em></div>
+<div><small>Marge</small><strong>34 %</strong><em>+2 pts</em></div>
+<div><small>Devis en attente</small><strong>6</strong></div>
+</div>
+<div class="bars">
+<div>Juil.<i style="width:55%"></i></div>
+<div>Août<i style="width:42%"></i></div>
+<div>Sept.<i style="width:68%"></i></div>
+<div>Oct.<i style="width:74%"></i></div>
+<div>Nov.<i style="width:86%"></i></div>
+</div>
+<table class="rows">
+<tr><td>Devis 2026-041 · Rénovation salle de bain</td><td><span class="st ok">Accepté</span></td></tr>
+<tr><td>Devis 2026-042 · Pose de cuisine</td><td><span class="st wait">En attente</span></td></tr>
+<tr><td>Devis 2026-043 · Peinture bureaux</td><td><span class="st">Envoyé</span></td></tr>
+</table>
+</div>
+</div>
+<div class="how">
+<div><b>On échange</b><span>Gratuitement, sur votre façon de travailler et vos besoins.</span></div>
+<div><b>Je propose une maquette</b><span>Vous voyez l'outil avant qu'il soit développé.</span></div>
+<div><b>Je développe et installe</b><span>Avec reprise de vos données existantes (Excel, fichiers).</span></div>
+<div><b>Je vous accompagne</b><span>Prise en main, corrections et évolutions dans la durée.</span></div>
+</div>
+</div></section>
+
+<style>
 .proj{background:var(--dark);color:#eef1f3}
 .proj h2{color:#fff}
 .proj .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
@@ -185,7 +264,7 @@ nav .cta{background:var(--red)}
 <div class="grid">
 <article><span class="when">Depuis 2023</span><h3>Consultant développeur Full Stack</h3><p>Missions en conseil : développement Java / Spring Boot et Angular, intégration d'IA, déploiement et reporting.</p></article>
 <article><span class="when">Formation</span><h3>Master Intelligence Artificielle et Big Data</h3><p>IA School. Machine learning, traitement du langage, données massives.</p></article>
-<article><span class="when">Aujourd'hui</span><h3>Développeur freelance</h3><p>Micro-entreprise de services informatiques : développement d'applications et intégration d'IA pour entreprises et ESN.</p></article>
+<article><span class="when">Aujourd'hui</span><h3>Développeur freelance</h3><p>Micro-entreprise de services informatiques : back-office sur mesure pour artisans et TPE, développement d'applications et intégration d'IA pour entreprises et ESN.</p></article>
 </div>
 </div></section>
 
